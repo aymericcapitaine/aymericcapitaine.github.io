@@ -10,7 +10,7 @@ Hi! I am a postdoc researcher in the [Sycamore](https://www.epfl.ch/labs/sycamor
 
 I study decision-making under uncertainty in multi-agent systems, at the intersection of game theory, online optimization and statistical learning. 
 
-You can reach me at *firstname 'dot' lastname 'at' polytechnique 'dot' edu*.
+You can reach me at *firstname 'dot' lastname 'at' epfl 'dot' ch*.
 
 Preprints.
 ======
