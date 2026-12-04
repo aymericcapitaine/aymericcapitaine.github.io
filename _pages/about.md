@@ -8,7 +8,7 @@ redirect_from:
 ---
 Hi! I am a postdoc researcher in the [Sycamore](https://www.epfl.ch/labs/sycamore/) team at EPFL. I hold a PhD from Ecole Polytechnique where I worked under the supervision of Michael I. Jordan, Alain Durmus and Etienne Boursier. Before that, I graduated from the Ecole Normale Supérieure PSL in Statistics and Economics.
 
-I study decision-making under uncertainty in multi-agent systems, at the intersection of game theory, online optimization and statistical learning. 
+I study how to make better decisions under uncertainty, combining optimization and machine learning. I am also interested in how agents learn and adapt in strategic environments, where outcomes depend on the decisions of others.
 
 You can reach me at *firstname 'dot' lastname 'at' epfl 'dot' ch*.
 
